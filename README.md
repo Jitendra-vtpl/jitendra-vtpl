@@ -6,7 +6,7 @@ Full Stack Engineer with 7+ years of experience.
 
 FormMate is a modern online form builder platform.
 
-🌐 Website: http://formmate.in/
+🌐 Website: http://formmate.in
 
 ### Features
 
