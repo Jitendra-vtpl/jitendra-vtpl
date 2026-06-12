@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋 I'm Jit Kumar
 
-<!--
-**Jitendra-vtpl/jitendra-vtpl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Engineer with 7+ years of experience.
 
-Here are some ideas to get you started:
+## 🚀 Founder of FormMate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+FormMate is a modern online form builder platform.
+
+🌐 Website: http://formmate.in/
+
+### Features
+
+- Form Builder
+- Surveys
+- Response Collection
+- Analytics
+- Team Collaboration
+
+## 💻 Tech Stack
+
+- Node.js
+- React
+- Next.js
+- PHP
+- MySQL
+- Docker
+- Python
+- AI
+- AWS
+
+## Current Focus
+
+- SaaS Development
+- AI Integration
+- OCR & Document Processing
+- Agentic AI Systems
